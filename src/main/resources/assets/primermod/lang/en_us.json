@@ -1,0 +1,15 @@
+{
+  "itemGroup.primermod": "Example Mod Tab",
+  "block.primermod.example_block": "Example Block",
+  "item.primermod.example_item": "Example Item",
+
+  "item.primermod.ruby": "Ruby",
+
+  "primermod.configuration.title": "PrimerMod Configs",
+  "primermod.configuration.section.primermod.common.toml": "PrimerMod Configs",
+  "primermod.configuration.section.primermod.common.toml.title": "PrimerMod Configs",
+  "primermod.configuration.items": "Item List",
+  "primermod.configuration.logDirtBlock": "Log Dirt Block",
+  "primermod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "primermod.configuration.magicNumber": "Magic Number"
+}
